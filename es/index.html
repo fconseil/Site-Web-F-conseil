@@ -1,1 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F-CONSEIL — Consultoría y auditoría de sistemas de información para el sector público</title>
+  <meta name="description" content="Consultoría y auditoría de sistemas de información para administraciones públicas: auditoría de SI, plan director (PDSI), continuidad de actividad, gestión de crisis cibernéticas, dirección de SI a tiempo compartido. 25 años de experiencia al servicio del sector público.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Franck Ferrand — F-CONSEIL">
+  <link rel="canonical" href="https://f-conseil.org/es/">
+  <link rel="alternate" hreflang="fr" href="https://f-conseil.org/">
+  <link rel="alternate" hreflang="es" href="https://f-conseil.org/es/">
+  <link rel="alternate" hreflang="x-default" href="https://f-conseil.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="F-CONSEIL">
+  <meta property="og:title" content="F-CONSEIL — Consultoría y auditoría de sistemas de información para el sector público">
+  <meta property="og:description" content="Auditoría de SI, plan director, continuidad, ciberseguridad, dirección de SI a tiempo compartido. 25 años de experiencia al servicio de las administraciones públicas.">
+  <meta property="og:url" content="https://f-conseil.org/es/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/jpeg" href="/assets/logo-mark.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DM1YRDBNQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DM1YRDBNQ4');
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"F-CONSEIL","description":"Consultoría y auditoría de sistemas de información para administraciones públicas: auditoría de SI, plan director, continuidad de actividad, gestión de crisis cibernéticas, dirección de SI a tiempo compartido.","url":"https://f-conseil.org/es/","email":"f-conseil@outlook.com","telephone":"+33665603142","areaServed":[{"@type":"Country","name":"Francia"},{"@type":"Country","name":"España"},{"@type":"Country","name":"Bélgica"},{"@type":"Country","name":"Marruecos"}],"knowsAbout":["Auditoría de sistemas de información","Plan director de SI","Plan de continuidad de actividad","Gestión de crisis cibernéticas","Dirección de SI a tiempo compartido","Automatización con IA","Gobernanza de SI"],"serviceType":"Consultoría en sistemas de información","founder":{"@type":"Person","name":"Franck Ferrand"},"audience":{"@type":"Audience","audienceType":"Administraciones públicas y sector público"},"sameAs":["https://www.linkedin.com/in/f-conseil-8b9b01324/"]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; }
+    * { box-sizing: border-box; }
+    @keyframes fadeUp { from { opacity:0; transform: translateY(12px); } to { opacity:1; transform: translateY(0); } }
+    input:focus, textarea:focus, select:focus { outline: none; border-color: #2e7d97 !important; box-shadow: 0 0 0 3px rgba(46,125,151,.12); }
+    ::selection { background: #cdd9e2; }
+    a.plain { text-decoration:none; }
+    .fc-burger { display: none; }
+    @media (max-width: 860px) {
+      .fc-nav { display: none !important; }
+      .fc-nav.open { display: flex !important; flex-direction: column; align-items: stretch; width: 100%; gap: 4px; padding: 6px 0 14px; }
+      .fc-nav.open > button, .fc-nav.open > a.langpair { width: 100%; text-align: left; padding: 13px 6px !important; border-bottom: 1px solid #dbe7f3 !important; border-radius: 0 !important; }
+      .fc-nav.open > button:last-child { justify-content: center; text-align: center; margin-top: 8px; border-bottom: none !important; border-radius: 8px !important; padding: 14px 18px !important; }
+      .fc-burger { display: inline-flex !important; }
+    }
+  </style>
+</head>
+<body>
+<div id="app" style="min-height:100vh;background:#e9f1fb;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#16242f;-webkit-font-smoothing:antialiased;line-height:1.6;">
+
+  <!-- ============ HEADER ============ -->
+  <header style="position:sticky;top:0;z-index:50;background:rgba(233,241,251,.82);backdrop-filter:blur(10px);border-bottom:1px solid #d8e4f1;">
+    <div style="max-width:1180px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;flex-wrap:wrap;">
+      <button data-go="inicio" style="display:flex;align-items:center;gap:11px;background:none;border:none;cursor:pointer;padding:0;">
+        <img src="/assets/logo-mark.jpg" alt="F-CONSEIL" style="width:54px;height:54px;border-radius:9px;object-fit:cover;display:block;">
+        <span style="display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;">
+          <span style="font-family:'Spectral',serif;font-weight:600;font-size:19px;color:#0f2942;letter-spacing:-.01em;">F-CONSEIL</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.16em;color:#2e7d97;text-transform:uppercase;">Consultoría en sistemas de información</span>
+        </span>
+      </button>
+      <button class="fc-burger" id="burger" aria-label="Menú" style="align-items:center;justify-content:center;width:46px;height:46px;background:#0f2942;color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:22px;line-height:1;">☰</button>
+      <nav class="fc-nav" id="nav" style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;"></nav>
+    </div>
+  </header>
+
+  <main id="main"></main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="background:#0a1d30;color:#9fb4c2;">
+    <div style="max-width:1180px;margin:0 auto;padding:56px 24px 32px;display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between;">
+      <div style="flex:1 1 260px;max-width:340px;">
+        <div style="display:flex;align-items:center;gap:11px;margin-bottom:16px;">
+          <img src="/assets/logo-mark.jpg" alt="F-CONSEIL" style="width:34px;height:34px;border-radius:7px;object-fit:cover;display:block;">
+          <span style="font-family:'Spectral',serif;font-weight:600;font-size:18px;color:#fff;">F-CONSEIL</span>
+        </div>
+        <p style="font-size:14px;color:#8aa0af;margin:0;">Consultoría independiente en sistemas de información para administraciones públicas y el sector público.</p>
+      </div>
+      <div style="flex:0 1 auto;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#5e7689;text-transform:uppercase;margin-bottom:16px;">Navegación</div>
+        <div id="footnav" style="display:flex;flex-direction:column;gap:11px;align-items:flex-start;"></div>
+      </div>
+      <div style="flex:0 1 auto;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#5e7689;text-transform:uppercase;margin-bottom:16px;">Contacto</div>
+        <div style="display:flex;flex-direction:column;gap:11px;font-size:14px;">
+          <a href="mailto:f-conseil@outlook.com" class="plain" style="color:#bccdd9;">f-conseil@outlook.com</a>
+          <a href="tel:+33665603142" class="plain" style="color:#bccdd9;">+33 6 65 60 31 42</a>
+          <a href="https://www.linkedin.com/in/f-conseil-8b9b01324/" target="_blank" rel="noopener" class="plain" style="color:#bccdd9;">LinkedIn</a>
+          <span style="color:#8aa0af;">Francia, España, Bélgica, Marruecos · presencial y a distancia</span>
+          <a href="/" class="plain" style="color:#7fb6c9;margin-top:4px;">Version française →</a>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.08);">
+      <div style="max-width:1180px;margin:0 auto;padding:18px 24px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;font-size:12.5px;color:#5e7689;">
+        <span>© 2026 F-CONSEIL — Consultoría en sistemas de información</span>
+        <span>Aviso legal · Privacidad</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var NAVY = "#0f2942", TEAL = "#2e7d97";
+
+  var navItems = [
+    { key: "inicio", label: "Inicio" },
+    { key: "servicios", label: "Servicios" },
+    { key: "enfoque", label: "Mi enfoque" },
+    { key: "sobre", label: "Sobre mí" },
+    { key: "contacto", label: "Contacto" }
+  ];
+
+  var prestaciones = [
+    { idx: "01", short: "Auditoría del SI", title: "Auditoría del sistema de información", img: "/assets/prestations/p01.jpg", desc: "Un diagnóstico objetivo de su SI: infraestructura, aplicaciones, seguridad, organización y normativa. Sabrá con precisión en qué punto se encuentra.", benefit: "Decisiones con criterio, sin puntos ciegos." },
+    { idx: "02", short: "Gobernanza y dirección del SI", title: "Gobernanza y dirección del SI", img: "/assets/prestations/p02.jpg", desc: "Implantar los órganos, los indicadores y los procesos de decisión para dirigir de forma duradera su sistema de información, en coordinación con los cargos electos y los servicios.", benefit: "Un SI dirigido, no sufrido." },
+    { idx: "03", short: "Plan director de SI", title: "Enfoque global y estratégico — Plan director de SI", img: "/assets/prestations/p03.jpg", desc: "Una hoja de ruta a 3-5 años alineada con su proyecto de territorio y adaptada a sus limitaciones de tiempo y presupuesto, compartida con los cargos electos y los servicios.", benefit: "Una trayectoria clara y defendible." },
+    { idx: "04", short: "Continuidad de actividad", title: "Plan de continuidad de actividad", img: "/assets/prestations/p04.jpg", desc: "Anticipar el incidente en lugar de sufrirlo: copias de seguridad, procedimientos de recuperación y prioridades definidas, documentadas y probadas.", benefit: "Sus servicios esenciales protegidos." },
+    { idx: "05", short: "Gestión de crisis cibernéticas", title: "Gestión de crisis cibernéticas", img: "/assets/prestations/p05.jpg", desc: "Preparación de la organización y de la comunicación, procedimientos y fichas de actuación. Prepararse bien es controlar mejor el incidente.", benefit: "Reaccionar rápido, limitar el impacto." },
+    { idx: "06", short: "Dirección de SI a tiempo compartido", title: "Dirección de SI a tiempo compartido", img: "/assets/prestations/p06.jpg", desc: "La experiencia de un director de sistemas de información a tiempo parcial, para dirigir su SI sin el coste de un puesto a tiempo completo.", benefit: "Una dirección de SI a su medida." },
+    { idx: "07", short: "Automatización e IA", title: "Automatización de sus procesos con IA", img: "/assets/prestations/p07.jpg", desc: "Identificar sus necesidades y automatizar las tareas repetitivas de sus equipos con herramientas de IA controladas y supervisadas.", benefit: "Tiempo devuelto a lo esencial." },
+    { idx: "08", short: "Supervisión automatizada del SI", title: "Supervisión automatizada de su SI", img: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=70", desc: "Una consola de automatización centralizada para la administración y la supervisión de su SI.", benefit: "Un SI supervisado de forma continua." }
+  ];
+
+  var pasos = [
+    { idx: "1", title: "Encuadre", desc: "Comprender sus retos, su organización y definir el alcance de la misión con la dirección general y el cargo electo de referencia.", duree: "Aproximadamente 1 semana" },
+    { idx: "2", title: "Recopilación y análisis", desc: "Análisis documental (gobernanza, técnica, seguridad, finanzas) y entrevistas con la dirección, la informática, las finanzas, los RR. HH. y las áreas operativas.", duree: "Aproximadamente 3 semanas" },
+    { idx: "3", title: "Diagnóstico", desc: "Valoración de la madurez en los 8 ámbitos SI360®, análisis de brechas y evaluación de riesgos por probabilidad, impacto y criticidad.", duree: "Incluido en la fase de análisis" },
+    { idx: "4", title: "Recomendaciones", desc: "Un plan de acción priorizado y presupuestado: descripción, prioridad, responsable, plazo y esfuerzo estimado para cada acción.", duree: "Aproximadamente 2 semanas" },
+    { idx: "5", title: "Presentación y acompañamiento", desc: "Presentación a los cargos electos y a la dirección, y comité de seguimiento trimestral para medir el avance y la evolución de su índice SI360®.", duree: "Presentación 1 semana, seguimiento de 3 a 12 meses" }
+  ];
+
+  var domaines = [
+    "Gobernanza y estrategia",
+    "Organización y competencias",
+    "Infraestructura y redes",
+    "Aplicaciones y datos",
+    "Seguridad y cumplimiento",
+    "Proyectos e innovación",
+    "Continuidad y resiliencia",
+    "Dirección y rendimiento"
+  ];
+
+  var livrables = [
+    { title: "Informe de diagnóstico SI360®", desc: "Visión global de su SI y recomendaciones argumentadas." },
+    { title: "Matriz de madurez y riesgos", desc: "Evaluación por ámbito y priorización de riesgos." },
+    { title: "Hoja de ruta a 36 meses", desc: "Plan de acción detallado, presupuestado y priorizado." },
+    { title: "Cuadros de mando e indicadores", desc: "Dirección y seguimiento del rendimiento a lo largo del tiempo." },
+    { title: "Presentación ejecutiva", desc: "Presentación clara dirigida a los cargos electos y a la dirección." }
+  ];
+
+  var maturite = [
+    { n: "1", label: "Inicial", desc: "Prácticas reactivas" },
+    { n: "2", label: "Controlado", desc: "Procesos parciales" },
+    { n: "3", label: "Dirigido", desc: "Procesos supervisados" },
+    { n: "4", label: "Optimizado", desc: "Mejora continua" }
+  ];
+
+  var valores = [
+    { title: "Independencia", desc: "Mis recomendaciones van siempre en su interés, con apertura a soluciones de elección múltiple." },
+    { title: "Claridad", desc: "Entregables comprensibles tanto para los cargos electos como para los técnicos. Sin jerga innecesaria." },
+    { title: "Proximidad", desc: "Un interlocutor único, disponible y que conoce la realidad del sector público." },
+    { title: "Confidencialidad", desc: "Sus datos y sus vulnerabilidades no se divulgarán jamás." }
+  ];
+
+  var asuntos = [
+    "Auditoría del sistema de información",
+    "Gobernanza y dirección del SI",
+    "Plan director de SI",
+    "Plan de continuidad de actividad",
+    "Gestión de crisis cibernéticas",
+    "Dirección de SI compartida",
+    "Automatización de sus procesos con IA",
+    "Supervisión automatizada de su SI",
+    "Otra consulta"
+  ];
+
+  var state = { page: "inicio", formSent: false, menuOpen: false };
+  var esc = function (s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); };
+
+  function ctaBand(title, btnLabel, btnGo) {
+    return '<section style="background:' + NAVY + ';"><div style="max-width:1180px;margin:0 auto;padding:64px 24px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:space-between;">' +
+      '<h2 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(24px,3.2vw,34px);line-height:1.15;color:#fff;margin:0;max-width:22ch;">' + esc(title) + '</h2>' +
+      '<button data-go="' + btnGo + '" style="display:inline-flex;align-items:center;gap:8px;background:#fff;color:' + NAVY + ';font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:15px;padding:15px 28px;border-radius:6px;border:none;cursor:pointer;white-space:nowrap;">' + esc(btnLabel) + '</button>' +
+      '</div></section>';
+  }
+
+  function viewInicio() {
+    var pills = prestaciones.map(function (item) {
+      return '<button data-go="servicios" style="display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid #d3e0e9;border-radius:999px;padding:11px 19px;cursor:pointer;font-family:\'IBM Plex Sans\',sans-serif;font-size:14.5px;font-weight:600;color:' + NAVY + ';">' +
+        '<span style="width:7px;height:7px;border-radius:50%;background:' + TEAL + ';flex:none;"></span>' + esc(item.short) + '</button>';
+    }).join("");
+
+    var cards = prestaciones.map(function (item) {
+      return '<div style="background:#fff;border:1px solid #e3eaef;border-radius:11px;overflow:hidden;">' +
+        '<div style="position:relative;height:158px;background:#dde6ec;"><img src="' + item.img + '" alt="' + esc(item.title) + '" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>' +
+        '<div style="padding:24px 26px 26px;">' +
+        '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:20px;color:' + NAVY + ';margin:0 0 10px;">' + esc(item.title) + '</h3>' +
+        '<p style="font-size:14.5px;color:#5b6b77;margin:0 0 16px;">' + esc(item.desc) + '</p>' +
+        '<div style="font-size:13.5px;color:' + TEAL + ';font-weight:600;">→ ' + esc(item.benefit) + '</div></div></div>';
+    }).join("");
+
+    var stepsHtml = pasos.map(function (item) {
+      return '<div style="padding-top:18px;border-top:2px solid ' + NAVY + ';">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:13px;color:' + TEAL + ';margin-bottom:10px;">0' + item.idx + '</div>' +
+        '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:18px;color:' + NAVY + ';margin:0 0 8px;">' + esc(item.title) + '</h3>' +
+        '<p style="font-size:13.5px;color:#5b6b77;margin:0;">' + esc(item.desc) + '</p></div>';
+    }).join("");
+
+    return '<div style="animation:fadeUp .5s ease both;">' +
+      '<section style="max-width:1080px;margin:0 auto;padding:72px 24px 16px;text-align:center;">' +
+        '<div aria-hidden="true" style="width:48px;height:3px;border-radius:2px;background:linear-gradient(90deg,#2e7d97,#bfe3ee);margin:0 auto 30px;"></div>' +
+        '<h1 style="font-family:\'Spectral\',serif;font-weight:500;font-size:clamp(30px,4.4vw,52px);line-height:1.12;letter-spacing:-.02em;color:' + NAVY + ';margin:0 auto 28px;max-width:30ch;text-wrap:balance;">Su sistema de información, un <span style="white-space:nowrap;font-style:italic;font-weight:600;color:#1d5e75;">apoyo estratégico</span> para su territorio <span style="color:#2e7d97;font-style:italic;">&amp;</span> sus ciudadanos.</h1>' +
+        '<p style="font-size:19px;color:#4a5a66;max-width:620px;margin:0 auto 34px;">Un acompañamiento estratégico y operativo, con 25 años de experiencia en la función pública local y hospitalaria y en sus sistemas de información.</p>' +
+        '<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">' +
+          '<button data-go="contacto" style="display:inline-flex;align-items:center;gap:8px;background:' + NAVY + ';color:#fff;font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:15px;padding:14px 26px;border-radius:6px;border:none;cursor:pointer;">Solicitar una cita</button>' +
+          '<button data-go="enfoque" style="display:inline-flex;align-items:center;gap:8px;background:#fff;color:' + NAVY + ';font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:15px;padding:14px 26px;border-radius:6px;border:1px solid #cdd9e2;cursor:pointer;">Mi enfoque</button>' +
+        '</div>' +
+      '</section>' +
+      '<section style="max-width:1080px;margin:0 auto;padding:18px 24px 44px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:11.5px;letter-spacing:.16em;color:' + TEAL + ';text-transform:uppercase;text-align:center;margin-bottom:20px;">Mis áreas de especialización</div>' +
+        '<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">' + pills + '</div>' +
+      '</section>' +
+      '<section style="max-width:1180px;margin:0 auto;padding:8px 24px 64px;">' +
+        '<div style="position:relative;border-radius:16px;overflow:hidden;aspect-ratio:24/9;box-shadow:0 24px 50px -28px rgba(15,41,66,.45);">' +
+          '<img src="/assets/site-hero-banner.jpg" alt="Centro de una ciudad al servicio de sus ciudadanos" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">' +
+          '<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,41,66,.78) 0%,rgba(15,41,66,.42) 42%,rgba(15,41,66,.05) 70%);"></div>' +
+          '<div style="position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;padding:0 clamp(26px,5vw,60px);max-width:560px;"><div>' +
+            '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:11.5px;letter-spacing:.16em;color:#9fd2e2;text-transform:uppercase;margin-bottom:14px;">Proximidad y servicio público</div>' +
+            '<p style="font-family:\'Spectral\',serif;font-weight:500;font-size:clamp(20px,2.6vw,30px);line-height:1.22;color:#fff;margin:0;text-wrap:balance;">Un sistema de información al servicio de su territorio y de sus ciudadanos.</p>' +
+          '</div></div>' +
+        '</div>' +
+      '</section>' +
+      '<section style="padding:76px 0;background:#fff;border-top:1px solid #eef2f5;border-bottom:1px solid #eef2f5;">' +
+        '<div style="max-width:1180px;margin:0 auto;padding:0 24px;">' +
+          '<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:42px;">' +
+            '<div><div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:14px;">Servicios</div>' +
+            '<h2 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.12;color:' + NAVY + ';margin:0;max-width:18ch;">Del diagnóstico a la implementación.</h2></div>' +
+            '<button data-go="servicios" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;font-weight:600;color:' + TEAL + ';background:none;border:none;cursor:pointer;padding:0;white-space:nowrap;">Todos los servicios →</button>' +
+          '</div>' +
+          '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;">' + cards + '</div>' +
+        '</div>' +
+      '</section>' +
+      '<section style="position:relative;background:#0a1d30;overflow:hidden;">' +
+        '<img src="/assets/site-middle-band.jpg" alt="Al servicio de las administraciones públicas" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.30;">' +
+        '<div style="position:relative;max-width:1180px;margin:0 auto;padding:88px 24px;text-align:center;">' +
+          '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.16em;color:#7fb6c9;text-transform:uppercase;margin-bottom:18px;">Al servicio del interés general</div>' +
+          '<p style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(24px,3.4vw,38px);line-height:1.2;color:#fff;margin:0 auto;max-width:24ch;text-wrap:balance;">25 años de experiencia al servicio de las administraciones públicas y de su sistema de información.</p>' +
+        '</div>' +
+      '</section>' +
+      '<section style="padding:76px 0;"><div style="max-width:1180px;margin:0 auto;padding:0 24px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:14px;">Mi enfoque</div>' +
+        '<h2 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(26px,3.4vw,38px);line-height:1.12;color:' + NAVY + ';margin:0 0 44px;max-width:20ch;">Un método sencillo, del contexto a la trayectoria.</h2>' +
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;">' + stepsHtml + '</div>' +
+      '</div></section>' +
+      ctaBand("Hablemos de su sistema de información.", "Solicitar un servicio", "contacto") +
+      '</div>';
+  }
+
+  function viewServicios() {
+    var cards = prestaciones.map(function (item) {
+      return '<div style="background:#fff;border:1px solid #e3eaef;border-radius:11px;padding:30px;display:flex;flex-direction:column;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:13px;color:#9aa9b3;margin-bottom:16px;">' + item.idx + '</div>' +
+        '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:21px;color:' + NAVY + ';margin:0 0 12px;">' + esc(item.title) + '</h3>' +
+        '<p style="font-size:15px;color:#5b6b77;margin:0 0 20px;flex:1;">' + esc(item.desc) + '</p>' +
+        '<div style="display:flex;align-items:center;gap:9px;padding-top:16px;border-top:1px solid #eef2f5;font-size:14px;color:' + TEAL + ';font-weight:600;">→ ' + esc(item.benefit) + '</div></div>';
+    }).join("");
+    return '<div style="animation:fadeUp .5s ease both;">' +
+      '<section style="max-width:1180px;margin:0 auto;padding:64px 24px 36px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12.5px;letter-spacing:.16em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:20px;">Servicios</div>' +
+        '<h1 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(32px,4.4vw,50px);line-height:1.08;letter-spacing:-.015em;color:' + NAVY + ';margin:0 0 20px;max-width:18ch;">Acompañamiento estratégico e implementación.</h1>' +
+        '<p style="font-size:18px;color:#4a5a66;max-width:640px;margin:0;">Cada misión combina una visión clara y una ejecución concreta. Usted mantiene el control; yo aporto el método, la experiencia y la disponibilidad.</p>' +
+      '</section>' +
+      '<section style="padding:24px 0 72px;"><div style="max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px;">' + cards + '</div></section>' +
+      '<section style="background:' + NAVY + ';"><div style="max-width:1180px;margin:0 auto;padding:60px 24px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:space-between;">' +
+        '<div><h2 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(24px,3vw,32px);color:#fff;margin:0 0 8px;">¿Un servicio a medida?</h2>' +
+        '<p style="color:#b9cdd9;font-size:16px;margin:0;">Describa su necesidad y le respondo en 48 h.</p></div>' +
+        '<button data-go="contacto" style="display:inline-flex;align-items:center;gap:8px;background:#fff;color:' + NAVY + ';font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:15px;padding:15px 28px;border-radius:6px;border:none;cursor:pointer;white-space:nowrap;">Contactarme</button>' +
+      '</div></section>' +
+      '</div>';
+  }
+
+  function viewEnfoque() {
+    var dom = domaines.map(function (d) {
+      return '<div style="background:#fff;border:1px solid #e3eaef;border-radius:9px;padding:16px 18px;display:flex;align-items:center;gap:11px;">' +
+        '<span style="width:7px;height:7px;border-radius:50%;background:' + TEAL + ';flex:none;"></span>' +
+        '<span style="font-size:14.5px;font-weight:600;color:' + NAVY + ';">' + esc(d) + '</span></div>';
+    }).join("");
+    var steps = pasos.map(function (item) {
+      return '<div style="display:flex;gap:26px;align-items:flex-start;padding:26px 0;border-bottom:1px solid #e7edf1;">' +
+        '<div style="flex:none;width:54px;height:54px;border-radius:50%;background:#fff;border:2px solid ' + NAVY + ';display:flex;align-items:center;justify-content:center;font-family:\'Spectral\',serif;font-weight:600;font-size:20px;color:' + NAVY + ';">' + item.idx + '</div>' +
+        '<div style="padding-top:4px;">' +
+          '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:22px;color:' + NAVY + ';margin:0 0 8px;">' + esc(item.title) + '</h3>' +
+          '<p style="font-size:16px;color:#5b6b77;margin:0 0 8px;max-width:60ch;">' + esc(item.desc) + '</p>' +
+          '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12.5px;color:' + TEAL + ';">' + esc(item.duree) + '</div>' +
+        '</div></div>';
+    }).join("");
+    var liv = livrables.map(function (l) {
+      return '<div style="background:#fff;border:1px solid #e3eaef;border-radius:10px;padding:18px 20px;">' +
+        '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:17px;color:' + NAVY + ';margin:0 0 5px;">' + esc(l.title) + '</h3>' +
+        '<p style="font-size:14px;color:#5b6b77;margin:0;">' + esc(l.desc) + '</p></div>';
+    }).join("");
+    var mat = maturite.map(function (m) {
+      return '<div style="display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e3eaef;border-radius:10px;padding:14px 18px;">' +
+        '<span style="flex:none;width:30px;height:30px;border-radius:7px;background:' + NAVY + ';color:#fff;font-family:\'IBM Plex Mono\',monospace;font-size:13px;display:flex;align-items:center;justify-content:center;">' + m.n + '</span>' +
+        '<div><div style="font-size:15px;font-weight:600;color:' + NAVY + ';">' + esc(m.label) + '</div>' +
+        '<div style="font-size:13px;color:#5b6b77;">' + esc(m.desc) + '</div></div></div>';
+    }).join("");
+    return '<div style="animation:fadeUp .5s ease both;">' +
+      '<section style="max-width:1180px;margin:0 auto;padding:64px 24px 40px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12.5px;letter-spacing:.16em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:20px;">Mi enfoque — Método SI360®</div>' +
+        '<h1 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(32px,4.4vw,50px);line-height:1.08;letter-spacing:-.015em;color:' + NAVY + ';margin:0 0 20px;max-width:20ch;">Un método global, del diagnóstico a la trayectoria.</h1>' +
+        '<p style="font-size:18px;color:#4a5a66;max-width:680px;margin:0 0 18px;">SI360® es un método estructurado y reproducible que evalúa su sistema de información desde todos sus ángulos (gobernanza, organización, infraestructura, aplicaciones, seguridad, proyectos, continuidad y dirección) para llegar a decisiones pertinentes y duraderas.</p>' +
+        '<p style="font-size:18px;color:#4a5a66;max-width:680px;margin:0;">Un enfoque colaborativo y pragmático, centrado en sus prioridades, que habla tanto a los cargos electos como a los equipos técnicos.</p>' +
+      '</section>' +
+      '<section style="padding:20px 0 8px;"><div style="max-width:1180px;margin:0 auto;padding:0 24px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:26px;">Los 8 ámbitos analizados</div>' +
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;">' + dom + '</div>' +
+      '</div></section>' +
+      '<section style="padding:56px 0 20px;"><div style="max-width:880px;margin:0 auto;padding:0 24px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:8px;">El método</div>' +
+        '<h2 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(24px,3vw,34px);line-height:1.12;color:' + NAVY + ';margin:0 0 10px;">Una misión en 5 etapas clave.</h2>' + steps +
+      '</div></section>' +
+      '<section style="padding:56px 0;"><div style="max-width:1180px;margin:0 auto;padding:0 24px;display:flex;gap:44px;flex-wrap:wrap;">' +
+        '<div style="flex:1 1 400px;min-width:0;">' +
+          '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:22px;">Los entregables SI360®</div>' +
+          '<div style="display:flex;flex-direction:column;gap:14px;">' + liv + '</div>' +
+        '</div>' +
+        '<div style="flex:1 1 320px;min-width:0;">' +
+          '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:22px;">4 niveles de madurez</div>' +
+          '<div style="display:flex;flex-direction:column;gap:10px;">' + mat + '</div>' +
+        '</div>' +
+      '</div></section>' +
+      ctaBand("¿Listo para aclarar su trayectoria de SI?", "Solicitar un servicio", "contacto") +
+      '</div>';
+  }
+
+  function viewSobre() {
+    var cards = valores.map(function (item) {
+      return '<div style="background:#fff;border:1px solid #e3eaef;border-radius:11px;padding:26px;">' +
+        '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:18px;color:' + NAVY + ';margin:0 0 10px;">' + esc(item.title) + '</h3>' +
+        '<p style="font-size:14px;color:#5b6b77;margin:0;">' + esc(item.desc) + '</p></div>';
+    }).join("");
+    return '<div style="animation:fadeUp .5s ease both;">' +
+      '<section style="max-width:1180px;margin:0 auto;padding:64px 24px 60px;display:flex;gap:56px;flex-wrap:wrap;">' +
+        '<div style="flex:1 1 460px;min-width:0;">' +
+          '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12.5px;letter-spacing:.16em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:20px;">Sobre mí</div>' +
+          '<h1 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(32px,4.2vw,48px);line-height:1.08;letter-spacing:-.015em;color:' + NAVY + ';margin:0 0 24px;max-width:18ch;">Un interlocutor único, que domina los engranajes de la administración pública.</h1>' +
+          '<p style="font-size:17px;color:#4a5a66;margin:0 0 18px;">Soy Franck Ferrand, consultor independiente en sistemas de información. Tras 25 años de experiencia como director de SI en la función pública, hoy acompaño a las administraciones públicas y a las entidades del sector público en la dirección, la seguridad y la modernización de su sistema de información.</p>' +
+          '<p style="font-size:17px;color:#4a5a66;margin:0 0 18px;">Mi enfoque es sencillo: comprender su contexto antes de proponer recomendaciones adaptadas a su estructura, buscar soluciones concretas y sostenibles en el tiempo y hablar un lenguaje claro, comprensible para todos.</p>' +
+          '<p style="font-size:17px;color:#4a5a66;margin:0;">Independiente de cualquier proveedor o fabricante, me comprometo a defender su interés y el del servicio prestado a los empleados públicos y a los ciudadanos.</p>' +
+        '</div>' +
+        '<div style="flex:0 1 240px;min-width:0;">' +
+          '<div style="position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4;border:1px solid #dde6ec;background:#e8eef3;">' +
+            '<img src="/assets/site-portrait.jpg" alt="Al servicio de la administración pública" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">' +
+          '</div>' +
+        '</div>' +
+      '</section>' +
+      '<section style="padding:8px 0 76px;"><div style="max-width:1180px;margin:0 auto;padding:0 24px;">' +
+        '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:28px;">Mis compromisos</div>' +
+        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;">' + cards + '</div>' +
+      '</div></section>' +
+      ctaBand("Conozcámonos en torno a su proyecto.", "Solicitar una cita", "contacto") +
+      '</div>';
+  }
+
+  function viewContacto() {
+    var right;
+    if (state.formSent) {
+      right = '<div style="background:#fff;border:1px solid #e3eaef;border-radius:12px;padding:40px;text-align:center;">' +
+        '<div style="width:56px;height:56px;border-radius:50%;background:#eaf6f0;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:26px;color:#3aa07a;">✓</div>' +
+        '<h3 style="font-family:\'Spectral\',serif;font-weight:600;font-size:23px;color:' + NAVY + ';margin:0 0 10px;">Gracias, su solicitud ha sido registrada.</h3>' +
+        '<p style="font-size:15px;color:#5b6b77;margin:0 0 24px;">Me pondré en contacto con usted en muy breve plazo.</p>' +
+        '<button id="resetForm" style="background:none;border:1px solid #cdd9e2;color:' + NAVY + ';font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:14px;padding:11px 20px;border-radius:6px;cursor:pointer;">Enviar otra solicitud</button></div>';
+    } else {
+      var opts = asuntos.map(function (s) { return '<option>' + esc(s) + '</option>'; }).join("");
+      right = '<form id="contactForm" action="https://formspree.io/f/mlgywwbl" method="POST" style="background:#fff;border:1px solid #e3eaef;border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:18px;">' +
+        '<input type="hidden" name="_subject" value="Nueva solicitud (ES) — F-CONSEIL">' +
+        '<input type="hidden" name="_language" value="es">' +
+        '<p style="display:none;"><label>No rellenar: <input name="_gotcha"></label></p>' +
+        '<div style="display:flex;gap:16px;flex-wrap:wrap;">' +
+          '<label style="flex:1 1 160px;display:flex;flex-direction:column;gap:7px;"><span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.1em;color:#5b6b77;text-transform:uppercase;">Nombre *</span>' +
+          '<input type="text" name="nombre" required placeholder="Su nombre" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;color:#16242f;padding:11px 13px;border:1px solid #d8e1e8;border-radius:7px;background:#fbfcfd;"></label>' +
+          '<label style="flex:1 1 160px;display:flex;flex-direction:column;gap:7px;"><span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.1em;color:#5b6b77;text-transform:uppercase;">Administración / entidad</span>' +
+          '<input type="text" name="entidad" placeholder="Ayuntamiento, entidad, servicio…" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;color:#16242f;padding:11px 13px;border:1px solid #d8e1e8;border-radius:7px;background:#fbfcfd;"></label>' +
+        '</div>' +
+        '<div style="display:flex;gap:16px;flex-wrap:wrap;">' +
+          '<label style="flex:1 1 160px;display:flex;flex-direction:column;gap:7px;"><span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.1em;color:#5b6b77;text-transform:uppercase;">Email *</span>' +
+          '<input type="email" name="email" required placeholder="usted@administracion.es" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;color:#16242f;padding:11px 13px;border:1px solid #d8e1e8;border-radius:7px;background:#fbfcfd;"></label>' +
+          '<label style="flex:1 1 160px;display:flex;flex-direction:column;gap:7px;"><span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.1em;color:#5b6b77;text-transform:uppercase;">Teléfono</span>' +
+          '<input type="tel" name="telefono" placeholder="Opcional" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;color:#16242f;padding:11px 13px;border:1px solid #d8e1e8;border-radius:7px;background:#fbfcfd;"></label>' +
+        '</div>' +
+        '<label style="display:flex;flex-direction:column;gap:7px;"><span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.1em;color:#5b6b77;text-transform:uppercase;">Asunto</span>' +
+          '<select name="asunto" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;color:#16242f;padding:11px 13px;border:1px solid #d8e1e8;border-radius:7px;background:#fbfcfd;cursor:pointer;">' + opts + '</select></label>' +
+        '<label style="display:flex;flex-direction:column;gap:7px;"><span style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.1em;color:#5b6b77;text-transform:uppercase;">Su mensaje *</span>' +
+          '<textarea name="mensaje" required rows="5" placeholder="Describa su contexto y su necesidad…" style="font-family:\'IBM Plex Sans\',sans-serif;font-size:15px;color:#16242f;padding:11px 13px;border:1px solid #d8e1e8;border-radius:7px;background:#fbfcfd;resize:vertical;"></textarea></label>' +
+        '<button type="submit" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;background:' + NAVY + ';color:#fff;font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:15px;padding:14px 26px;border-radius:7px;border:none;cursor:pointer;margin-top:4px;">Enviar mi solicitud</button>' +
+        '<p style="font-size:12px;color:#9aa9b3;margin:0;text-align:center;">Al enviar este formulario, acepta ser contactado en relación con su solicitud.</p>' +
+      '</form>';
+    }
+    return '<div style="animation:fadeUp .5s ease both;">' +
+      '<section style="max-width:1180px;margin:0 auto;padding:64px 24px 76px;display:flex;gap:56px;flex-wrap:wrap;">' +
+        '<div style="flex:1 1 360px;min-width:0;">' +
+          '<div style="font-family:\'IBM Plex Mono\',monospace;font-size:12.5px;letter-spacing:.16em;color:' + TEAL + ';text-transform:uppercase;margin-bottom:20px;">Contacto</div>' +
+          '<h1 style="font-family:\'Spectral\',serif;font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.015em;color:' + NAVY + ';margin:0 0 20px;max-width:14ch;">Hablemos de su necesidad.</h1>' +
+          '<p style="font-size:17px;color:#4a5a66;margin:0 0 36px;max-width:44ch;">Describa su contexto en unas líneas. Le respondo personalmente en muy breve plazo.</p>' +
+          '<div style="display:flex;flex-direction:column;gap:22px;">' +
+            '<div><div style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.12em;color:#8595a0;text-transform:uppercase;margin-bottom:6px;">Email</div>' +
+              '<a href="mailto:f-conseil@outlook.com" class="plain" style="font-size:16px;color:#16242f;">f-conseil@outlook.com</a></div>' +
+            '<div><div style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.12em;color:#8595a0;text-transform:uppercase;margin-bottom:6px;">Teléfono</div>' +
+              '<a href="tel:+33665603142" class="plain" style="font-size:16px;color:#16242f;">+33 6 65 60 31 42</a></div>' +
+            '<div><div style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.12em;color:#8595a0;text-transform:uppercase;margin-bottom:6px;">LinkedIn</div>' +
+              '<a href="https://www.linkedin.com/in/f-conseil-8b9b01324/" target="_blank" rel="noopener" class="plain" style="font-size:16px;color:#16242f;">linkedin.com/in/f-conseil</a></div>' +
+            '<div><div style="font-family:\'IBM Plex Mono\',monospace;font-size:11px;letter-spacing:.12em;color:#8595a0;text-transform:uppercase;margin-bottom:6px;">Zona de actuación</div>' +
+              '<div style="font-size:16px;color:#16242f;">Francia, España, Bélgica, Marruecos — presencial y a distancia</div></div>' +
+            '<div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#3aa07a;margin-top:4px;">' +
+              '<span style="width:8px;height:8px;border-radius:50%;background:#3aa07a;display:inline-block;"></span>Disponible para nuevos proyectos</div>' +
+          '</div>' +
+        '</div>' +
+        '<div style="flex:1 1 420px;min-width:0;">' + right + '</div>' +
+      '</section></div>';
+  }
+
+  var views = { inicio: viewInicio, servicios: viewServicios, enfoque: viewEnfoque, sobre: viewSobre, contacto: viewContacto };
+
+  function navStyle(active) {
+    var base = "font-family:'IBM Plex Sans',sans-serif;font-size:15px;background:none;cursor:pointer;padding:6px 2px;";
+    return active ? base + "font-weight:600;color:" + NAVY + ";border:none;border-bottom:2px solid " + TEAL + ";"
+                  : base + "font-weight:500;color:#5b6b77;border:none;border-bottom:2px solid transparent;";
+  }
+
+  function renderNav() {
+    var nav = document.getElementById("nav");
+    nav.className = "fc-nav" + (state.menuOpen ? " open" : "");
+    var items = navItems.map(function (it) {
+      return '<button data-go="' + it.key + '" aria-current="' + (state.page === it.key ? "page" : "false") + '" style="' + navStyle(state.page === it.key) + '">' + esc(it.label) + '</button>';
+    }).join("");
+    var lang = '<a href="/" class="plain langpair" title="Version française" style="display:inline-flex;align-items:center;gap:7px;font-family:\'IBM Plex Mono\',monospace;font-size:12.5px;">' +
+      '<span style="color:#5b6b77;font-weight:500;">FR</span><span style="color:#cdd9e2;">|</span><span style="color:' + NAVY + ';font-weight:700;">ES</span></a>';
+    var cta = '<button data-go="contacto" style="display:inline-flex;align-items:center;gap:7px;background:' + NAVY + ';color:#fff;font-family:\'IBM Plex Sans\',sans-serif;font-weight:600;font-size:14px;padding:10px 18px;border-radius:6px;border:none;cursor:pointer;">Solicitar un servicio</button>';
+    nav.innerHTML = items + lang + cta;
+    document.getElementById("footnav").innerHTML = navItems.map(function (it) {
+      return '<button data-go="' + it.key + '" style="background:none;border:none;color:#bccdd9;font-family:\'IBM Plex Sans\',sans-serif;font-size:14px;cursor:pointer;padding:0;">' + esc(it.label) + '</button>';
+    }).join("");
+    document.getElementById("burger").textContent = state.menuOpen ? "✕" : "☰";
+  }
+
+  var titles = {
+    inicio: "F-CONSEIL — Consultoría y auditoría de sistemas de información para el sector público",
+    servicios: "Servicios — F-CONSEIL",
+    enfoque: "Mi enfoque — Método SI360® — F-CONSEIL",
+    sobre: "Sobre mí — F-CONSEIL",
+    contacto: "Contacto — F-CONSEIL"
+  };
+
+  function render() {
+    renderNav();
+    document.getElementById("main").innerHTML = (views[state.page] || viewInicio)();
+    document.title = titles[state.page] || titles.inicio;
+  }
+
+  function go(page) {
+    state.page = page; state.formSent = false; state.menuOpen = false;
+    try { history.replaceState(null, "", "#" + page); } catch (e) {}
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    render();
+    if (typeof gtag === "function") { try { gtag('event', 'page_view', { page_path: '/es/#' + page }); } catch (e) {} }
+  }
+
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("#burger")) { state.menuOpen = !state.menuOpen; renderNav(); return; }
+    var btn = e.target.closest("[data-go]");
+    if (btn) { e.preventDefault(); go(btn.getAttribute("data-go")); return; }
+    if (e.target.id === "resetForm") { state.formSent = false; render(); }
+  });
+
+  document.addEventListener("submit", function (e) {
+    if (e.target && e.target.id === "contactForm") {
+      e.preventDefault();
+      var form = e.target;
+      try {
+        fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+          .then(function () { state.formSent = true; render(); })
+          .catch(function () { state.formSent = true; render(); });
+      } catch (err) { state.formSent = true; render(); }
+    }
+  });
+
+  var initial = (location.hash || "").replace("#", "");
+  if (views[initial]) state.page = initial;
+  render();
+})();
+</script>
+</body>
+</html>
 
